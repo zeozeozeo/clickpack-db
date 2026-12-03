@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-01T16:21:57.683741+00:00",
-    "updated_at_unix": 1796142117,
+    "updated_at_iso": "2026-12-03T19:48:48.041472+00:00",
+    "updated_at_unix": 1796327328,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -3659,6 +3659,15 @@
             "added_at": "2026-05-02T20:44:41.812394+00:00",
             "checksum": "8d58223690ed34abb5326a3a4212e63a",
             "sound_count": 50
+        },
+        "fresh": {
+            "size": 351552,
+            "uncompressed_size": 347338,
+            "sound_count": 39,
+            "has_noise": false,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/fresh.zip",
+            "added_at": "2026-12-03T19:48:48.040495+00:00",
+            "checksum": "6e281f9b2074e1813af5680c4ed2cdb4"
         },
         "fwg502": {
             "size": 2081284,
@@ -9754,6 +9763,6 @@
             "sound_count": 41
         }
     },
-    "version": 593,
+    "version": 594,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
