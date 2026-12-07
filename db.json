@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-03T19:48:48.041472+00:00",
-    "updated_at_unix": 1796327328,
+    "updated_at_iso": "2026-12-07T09:57:56.868749+00:00",
+    "updated_at_unix": 1796637476,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -5404,6 +5404,15 @@
             "checksum": "537bbbb88e0653bc16ff9bf6c3522eef",
             "sound_count": 45
         },
+        "Mag1cW Stock Sayo": {
+            "size": 326236,
+            "uncompressed_size": 321452,
+            "sound_count": 46,
+            "has_noise": false,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/Mag1cW%20Stock%20Sayo.zip",
+            "added_at": "2026-12-07T09:57:56.867823+00:00",
+            "checksum": "a8ed6fa1cb268609bf54c373fccb8379"
+        },
         "Mag1cW's deathadder": {
             "size": 126014,
             "uncompressed_size": 124056,
@@ -9763,6 +9772,6 @@
             "sound_count": 41
         }
     },
-    "version": 594,
+    "version": 595,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
