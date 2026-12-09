@@ -2588,7 +2588,7 @@ function createClickSoundsPackJson(clickSoundsConfig) {
     $schema: "https://clicksounds.github.io/clicks/pack.schema.json",
     id: clickSoundsConfig.id,
     version: 1,
-    packmak: true,
+    generator: "Packmak by Zeo"
     type: clickSoundsConfig.type,
     name: clickSoundsConfig.packName,
     description: clickSoundsConfig.description,
