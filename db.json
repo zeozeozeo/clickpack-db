@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-11T02:48:12.978372+00:00",
-    "updated_at_unix": 1796957292,
+    "updated_at_iso": "2026-12-11T04:28:19.982784+00:00",
+    "updated_at_unix": 1796963299,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -8481,6 +8481,15 @@
             "added_at": "2024-03-17T11:40:03+00:00",
             "sound_count": 24
         },
+        "umfang wooting 80he": {
+            "size": 677641,
+            "uncompressed_size": 666033,
+            "sound_count": 109,
+            "has_noise": true,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/umfang%20wooting%2080he.zip",
+            "added_at": "2026-12-11T04:28:19.981964+00:00",
+            "checksum": "9b877951ce47f192da7586b9c527b448"
+        },
         "Unami Aula 0 key v2 ig": {
             "size": 732912,
             "uncompressed_size": 719918,
@@ -9781,6 +9790,6 @@
             "sound_count": 41
         }
     },
-    "version": 596,
+    "version": 597,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
