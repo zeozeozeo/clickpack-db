@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-07T09:57:56.868749+00:00",
-    "updated_at_unix": 1796637476,
+    "updated_at_iso": "2026-12-11T02:48:12.978372+00:00",
+    "updated_at_unix": 1796957292,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -9304,6 +9304,15 @@
             "checksum": "c71b511f1169c2af75b5621d1860fef5",
             "sound_count": 141
         },
+        "Wooting best": {
+            "size": 986621,
+            "uncompressed_size": 968739,
+            "sound_count": 168,
+            "has_noise": false,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/Wooting%20best.zip",
+            "added_at": "2026-12-11T02:48:12.976973+00:00",
+            "checksum": "791fe214bb65046db19f629ed1701888"
+        },
         "wooting test 3": {
             "size": 236650,
             "uncompressed_size": 232368,
@@ -9772,6 +9781,6 @@
             "sound_count": 41
         }
     },
-    "version": 595,
+    "version": 596,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
