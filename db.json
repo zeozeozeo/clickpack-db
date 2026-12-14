@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-14T16:37:22.996431+00:00",
-    "updated_at_unix": 1797266242,
+    "updated_at_iso": "2026-12-14T21:00:27.121236+00:00",
+    "updated_at_unix": 1797282027,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -5576,6 +5576,15 @@
             "added_at": "2024-03-17T11:40:03+00:00",
             "sound_count": 2
         },
+        "MCHOSE Ace 68 GT": {
+            "size": 322547,
+            "uncompressed_size": 316629,
+            "sound_count": 55,
+            "has_noise": false,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/MCHOSE%20Ace%2068%20GT.zip",
+            "added_at": "2026-12-14T21:00:27.120215+00:00",
+            "checksum": "41dbeece6e45ab0a5d40deee2dede120"
+        },
         "Melta's clicks": {
             "size": 135742,
             "uncompressed_size": 133580,
@@ -9799,6 +9808,6 @@
             "sound_count": 41
         }
     },
-    "version": 598,
+    "version": 599,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
