@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-16T04:49:14.242594+00:00",
-    "updated_at_unix": 1797396554,
+    "updated_at_iso": "2026-12-16T04:56:51.269057+00:00",
+    "updated_at_unix": 1797397011,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -4537,6 +4537,15 @@
             "checksum": "3e8b865466a0f0b2f7f3715b992a8688",
             "added_at": "2025-04-07T12:16:52+00:00",
             "sound_count": 14
+        },
+        "kapbom mouse v2": {
+            "size": 680152,
+            "uncompressed_size": 668318,
+            "sound_count": 110,
+            "has_noise": false,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/kapbom%20mouse%20v2.zip",
+            "added_at": "2026-12-16T04:56:51.268130+00:00",
+            "checksum": "10c3ff5e8930c74b2259ea60c9dc1bbd"
         },
         "kebord v2": {
             "size": 604197,
@@ -9898,6 +9907,6 @@
             "sound_count": 41
         }
     },
-    "version": 609,
+    "version": 610,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
