@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-16T04:42:23.820295+00:00",
-    "updated_at_unix": 1797396143,
+    "updated_at_iso": "2026-12-16T04:44:55.474738+00:00",
+    "updated_at_unix": 1797396295,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -8733,6 +8733,15 @@
             "added_at": "2026-12-16T04:42:06.736732+00:00",
             "checksum": "24b1c123f844e9583cb5bd0a1ff6f994"
         },
+        "Unami Sayo 5": {
+            "size": 659192,
+            "uncompressed_size": 647688,
+            "sound_count": 107,
+            "has_noise": false,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/Unami%20Sayo%205.zip",
+            "added_at": "2026-12-16T04:44:55.473794+00:00",
+            "checksum": "b1189605e3dc6607c4b50c346576e4e6"
+        },
         "Unami SLNT Sayo": {
             "size": 499204,
             "uncompressed_size": 490310,
@@ -9844,6 +9853,6 @@
             "sound_count": 41
         }
     },
-    "version": 603,
+    "version": 604,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
