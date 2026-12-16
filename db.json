@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-16T04:57:07.986627+00:00",
-    "updated_at_unix": 1797397027,
+    "updated_at_iso": "2026-12-16T18:02:34.025030+00:00",
+    "updated_at_unix": 1797444154,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -9869,6 +9869,15 @@
             "added_at": "2025-05-18T10:00:41+00:00",
             "sound_count": 19
         },
+        "zonk vF": {
+            "size": 86074,
+            "uncompressed_size": 84494,
+            "sound_count": 15,
+            "has_noise": false,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/zonk%20vF.zip",
+            "added_at": "2026-12-16T18:02:34.024300+00:00",
+            "checksum": "5864a06706d25e3461e77a0d592b577d"
+        },
         "Zornwee star key": {
             "size": 369807,
             "uncompressed_size": 363067,
@@ -9916,6 +9925,6 @@
             "sound_count": 41
         }
     },
-    "version": 611,
+    "version": 612,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
