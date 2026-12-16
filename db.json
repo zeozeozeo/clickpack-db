@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-16T18:02:34.025030+00:00",
-    "updated_at_unix": 1797444154,
+    "updated_at_iso": "2026-12-16T18:02:50.318570+00:00",
+    "updated_at_unix": 1797444170,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -7263,6 +7263,15 @@
             "added_at": "2026-10-21T13:53:34.182683+00:00",
             "checksum": "c6c1169647fdb8de824294c8299308a9"
         },
+        "rk right arrowe": {
+            "size": 841212,
+            "uncompressed_size": 833068,
+            "sound_count": 76,
+            "has_noise": true,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/rk%20right%20arrowe.zip",
+            "added_at": "2026-12-16T18:02:50.317587+00:00",
+            "checksum": "6d2939740bcb6b0bc86560108bac9393"
+        },
         "rk up arrow": {
             "size": 754259,
             "uncompressed_size": 748167,
@@ -9925,6 +9934,6 @@
             "sound_count": 41
         }
     },
-    "version": 612,
+    "version": 613,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
