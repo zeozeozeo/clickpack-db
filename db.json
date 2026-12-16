@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-16T04:46:41.410336+00:00",
-    "updated_at_unix": 1797396401,
+    "updated_at_iso": "2026-12-16T04:48:57.073072+00:00",
+    "updated_at_unix": 1797396537,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -4195,6 +4195,15 @@
             "checksum": "f3a960a35405ccde5753ac1f1a7049dd",
             "added_at": "2024-03-17T11:40:03+00:00",
             "sound_count": 64
+        },
+        "hgrs sayo": {
+            "size": 345644,
+            "uncompressed_size": 343168,
+            "sound_count": 21,
+            "has_noise": true,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/hgrs%20sayo.zip",
+            "added_at": "2026-12-16T04:48:57.072110+00:00",
+            "checksum": "4daa06d079bc535055e1a10b6d309d23"
         },
         "hgrs sayodevice": {
             "size": 415622,
@@ -9880,6 +9889,6 @@
             "sound_count": 41
         }
     },
-    "version": 607,
+    "version": 608,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
