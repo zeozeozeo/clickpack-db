@@ -1,6 +1,6 @@
 {
-    "updated_at_iso": "2026-12-16T18:02:50.318570+00:00",
-    "updated_at_unix": 1797444170,
+    "updated_at_iso": "2026-12-16T20:01:00.103623+00:00",
+    "updated_at_unix": 1797451260,
     "clickpacks": {
         "0Pacitys_Clicks_V2": {
             "size": 101489,
@@ -9878,6 +9878,15 @@
             "added_at": "2025-05-18T10:00:41+00:00",
             "sound_count": 19
         },
+        "zonk v4": {
+            "size": 254077,
+            "uncompressed_size": 249331,
+            "sound_count": 45,
+            "has_noise": false,
+            "url": "https://github.com/zeozeozeo/clickpack-db/raw/main/out/zonk%20v4.zip",
+            "added_at": "2026-12-16T20:01:00.102762+00:00",
+            "checksum": "add923c752e9311845204ae4e10044c0"
+        },
         "zonk vF": {
             "size": 86074,
             "uncompressed_size": 84494,
@@ -9934,6 +9943,6 @@
             "sound_count": 41
         }
     },
-    "version": 613,
+    "version": 614,
     "hiatus": "https://hiatus.ruikasa.lol"
 }
